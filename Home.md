@@ -1,2 +1,3 @@
 - [김성훈](https://github.com/haemiii/2022-winter_study/wiki/%EA%B9%80%EC%84%B1%ED%9B%88)
 - [강혜미](https://github.com/haemiii/2022-winter_study/wiki/%F0%9F%91%91%EA%B0%95%ED%98%9C%EB%AF%B8-%EC%A1%B0%EC%9E%A5%EB%8B%98%F0%9F%91%91)
+- [김민지](https://github.com/haemiii/2022-winter_study/wiki/%EA%B9%80%EB%AF%BC%EC%A7%80)
