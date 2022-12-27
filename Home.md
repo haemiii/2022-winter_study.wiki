@@ -2,3 +2,4 @@
 - [강혜미](https://github.com/haemiii/2022-winter_study/wiki/%F0%9F%91%91%EA%B0%95%ED%98%9C%EB%AF%B8-%EC%A1%B0%EC%9E%A5%EB%8B%98%F0%9F%91%91)
 - [김민지](https://github.com/haemiii/2022-winter_study/wiki/%EA%B9%80%EB%AF%BC%EC%A7%80)
 - [이상혁](https://github.com/haemiii/2022-winter_study/wiki/%EC%9D%B4%EC%83%81%ED%98%81)
+- [신창석](https://github.com/haemiii/2022-winter_study/wiki/%EC%8B%A0%EC%B0%BD%EC%84%9D)
