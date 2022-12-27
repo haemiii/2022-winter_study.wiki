@@ -1,1 +1,1 @@
-.
+[김성훈](https://github.com/haemiii/2022-winter_study/wiki/%EA%B9%80%EC%84%B1%ED%9B%88)
