@@ -3,3 +3,12 @@
 - [김민지](https://github.com/haemiii/2022-winter_study/wiki/%EA%B9%80%EB%AF%BC%EC%A7%80)
 - [이상혁](https://github.com/haemiii/2022-winter_study/wiki/%EC%9D%B4%EC%83%81%ED%98%81)
 - [신창석](https://github.com/haemiii/2022-winter_study/wiki/%EC%8B%A0%EC%B0%BD%EC%84%9D)
+
+
+
+# 2022-12-27 회의 내용
+    1월 5일 까지 
+    2. Java강의 1시간씩 듣기 + language Java 2챕터씩 읽어보기
+    3. 자료구조 공부(Python) 
+    4. 코드업 기초 문제 100제 풀기
+    5. 파이썬 문법 공부(필요시)
