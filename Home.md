@@ -21,3 +21,6 @@
     2. language Java 2챕터씩 읽어보기 -> 요약하기!
     3. 자료구조 공부(Python)
     4. 파이썬 문법 공부(필요시) 
+
+    - 민지
+    1. ReactJs Master Class 6강까지 듣기!!!!!!!!
