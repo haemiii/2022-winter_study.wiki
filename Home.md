@@ -50,6 +50,7 @@
 
 ## key point!
 
+```
 -Spring Container & bean
     -> 자동
         -> 어노테이션을 사용! ( @Container , @ Service @Repository, @Autowired)
@@ -63,6 +64,7 @@ algorithm
     -> 정렬에 대해서 잘 알고 있어야한다
     -> 해가 올바른해인지 검증 가능해야한다!
     
+```
 
 # 2023-01-19 회의 내용
     1월 26일 까지
