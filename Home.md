@@ -51,7 +51,7 @@
 ## key point!
 
 ```
--Spring Container & bean
+Spring Container & bean
     -> 자동
         -> 어노테이션을 사용! ( @Container , @ Service @Repository, @Autowired)
     -> 코드 작성
